@@ -1,6 +1,6 @@
 # Mi Conversor de Temperatura
 
-Convierte temperaturas entre Celcius, Fahrenheit y Kelvin.
+Convierte temperaturas entre Celsius, Fahrenheit y Kelvin.
 
 ## Uso
 
@@ -12,9 +12,9 @@ Ingresa una temperatura en Celsius y obtendrás la equivalencia en Fahrenheit y 
 
 ## Funciones disponibles
 
-- `celsius_a_fahrenheit(c)` — convierte Celcius a Fahrenheit
-- `fahrenheit_a_celsius(f)` — convierte Fahrenheit a Celcius
-- `celsius_a_kelvin(c)` — convierte Celcius a Kelvin
+- `celsius_a_fahrenheit(c)` — convierte Celsius a Fahrenheit
+- `fahrenheit_a_celsius(f)` — convierte Fahrenheit a Celsius
+- `celsius_a_kelvin(c)` — convierte Celsius a Kelvin
 
 ## Tests
 
